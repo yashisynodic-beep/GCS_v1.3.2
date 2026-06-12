@@ -1,0 +1,10 @@
+build/
+dist/
+logs/
+*.exe
+*.log
+*.csv
+__pycache__/
+*.pyc
+*.mp4
+ics_rc.py

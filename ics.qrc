@@ -1,0 +1,25 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>icons/WhatsApp_Image_2025-11-28_at_14.29.41_8941b3a5-removebg-preview.png</file>
+    <file>icons/db-removebg-preview.png</file>
+    <file>icons/3-removebg-preview.png</file>
+    <file>icons/7-removebg-preview.png</file>
+    <file>icons/5-removebg-preview.png</file>
+    <file>icons/1-removebg-preview.png</file>
+    <file>icons/Untitled design (2).gif</file>
+    <file>icons/8848ee68ea738abadd3f2740df920522_X-Design.png</file>
+    <file>icons/ae611c1f902e7b91204fde7c659d4a36_X-Design.png</file>
+    <file>icons/message.png</file>
+    <file>icons/play.png</file>
+    <file>icons/power-button.png</file>
+    <file>icons/rewind.png</file>
+    <file>icons/fast-forward.png</file>
+    <file>icons/pause-play.png</file>
+    <file>icons/forward.png</file>
+    <file>icons/previous.png</file>
+    <file>icons/splash_bg.png</file>
+    <file>icons/Tess-logo.png</file>
+    <file>icons/bg_3.jpeg</file>
+    <file>icons/bg.png</file>
+  </qresource>
+</RCC>
